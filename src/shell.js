@@ -133,9 +133,8 @@ export function startShell() {
             `\nCapter Session Ended. Exit Code: ${exitCode}`
         );
 
-        console.log("\nHistory:");
+        // console.log("\nHistory:");
         // console.log(getHistory());
-        console.log(getHistory());
         saveHistory();
 
         process.exit(exitCode);
