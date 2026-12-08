@@ -1,6 +1,6 @@
 {
   "name": "capter-cli",
-  "version": "1.0.0",
+  "version": "1.1.1",
   "description": "Capture the terminal experience. Record interactive sessions and reconstruct them flawlessly as images.",
   "main": "index.js",
   "scripts": {
