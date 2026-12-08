@@ -1110,3 +1110,11 @@ Terminal image
 The prototype has successfully demonstrated the complete concept. The
 next work is to make this implementation robust, compatible, fast, and
 convenient as a reusable npm package.
+
+
+--------
+
+# new updates
+
+SVG opetion
+stripOSC : commands like " npm list " were changing terminal title , resulting OSC tags at end : the function in parser handles them

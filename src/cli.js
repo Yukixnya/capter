@@ -4,7 +4,7 @@ import { startShell, stopShell } from "./shell.js";
 import { showHelp } from "./commands/help.js";
 import { getListCommands } from "./commands/list.js";
 import { clearCapterData } from "./commands/flush.js";
-import { capTerminal } from "./commands/cap.js";
+import { capTerminal , capTerminalSVG } from "./commands/cap.js";
 
 const args = process.argv.slice(2);
 
@@ -14,7 +14,7 @@ if (args.length === 0) {
 }
 
 switch (args[0]) {
-    case "record":
+    case "capture":
         console.log("Capter is Loading");
         startShell();
         console.log("Capter is Activated");
@@ -47,6 +47,16 @@ switch (args[0]) {
     case "-cap":
         if (args[1] === "-i"){
             capTerminal(args[2]);
+        }
+        else console.log("Usage: capter -cap -i <id>");
+        break;
+
+    case "-cap":
+        if (args[1] === "png" && args[2] === "-i"){
+            capTerminal(args[3]);
+        }
+        else if (args[1] === "svg" && args[2] === "-i"){
+            capTerminalSVG(args[3]);
         }
         else console.log("Usage: capter -cap -i <id>");
         break;

@@ -1,14 +1,14 @@
 ```
 echo "hello"              ✅
 pwd                       ✅
-ls                        ⬅ test
+ls                        ✅
 cd ..                     ⬅ test
-mkdir test                ⬅ test
+mkdir test                ✅
 Get-Content file.txt      ⬅ test
-Write-Host colored text   ⬅ test
-abcxyz                    ⬅ test
-Get-Process               ⬅ test
+Write-Host colored text   ✅
+abcxyz                    ✅
+Get-Process               ✅
 Get-ChildItem -Recurse    ⬅ test
-python                    ⬅ later
+python                    ⬅ test
 
 ``

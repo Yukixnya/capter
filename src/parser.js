@@ -48,9 +48,12 @@ export function parseOutput(raw) {
     return tokens;
 }
 
+function stripOSC(data) {
+  return data.replace(/\x1B\][\s\S]*?(?:\x07|\x1B\\)/g, '');
+}
 
 export function buildTerminal(raw, cols = 120, rows = 30) {
-    const tokens = parseOutput(raw);
+    const tokens = parseOutput(stripOSC(raw));
 
     const terminal = new TerminalState(cols, rows);
 
